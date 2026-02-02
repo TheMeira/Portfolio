@@ -1,0 +1,17 @@
+import React from 'react'
+import { Html } from '@react-three/drei'
+
+const Loader = () => {
+  return (
+    <Html>
+    <div class className="felx justify-center items-center">
+        <div className="w-20 h-20 border-2 border-opacity-20 border-blue-500 border-t-blue-500 rounded-full animated-spin"/>
+
+
+    </div>
+    </Html>
+
+  )
+}
+
+export default Loader
