@@ -4,13 +4,12 @@ import { Html } from '@react-three/drei'
 const Loader = () => {
   return (
     <Html>
-    <div class className="felx justify-center items-center">
-        <div className="w-20 h-20 border-2 border-opacity-20 border-blue-500 border-t-blue-500 rounded-full animated-spin"/>
-
-
-    </div>
+      {/* Fixed: Removed 'class' and changed 'felx' to 'flex' */}
+      <div className="flex justify-center items-center">
+        {/* Fixed: Changed 'animated-spin' to 'animate-spin' */}
+        <div className="w-20 h-20 border-2 border-opacity-20 border-blue-500 border-t-blue-500 rounded-full animate-spin" />
+      </div>
     </Html>
-
   )
 }
 
